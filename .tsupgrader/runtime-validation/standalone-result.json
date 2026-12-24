@@ -1,0 +1,264 @@
+{
+  "planHash": "fbbba457b5c5fd128d1a48633c0ac30ddd6d06546fa54a69a4349a759fae730d",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-22T12:44:26.2676767Z",
+  "retryCount": 4,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 42945,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "typescript-typecheck",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm.\r\n\r\n\u003E agrotrace@1.0.0 typecheck\r\n\u003E tsc --noEmit\r\n\r\n",
+        "durationMs": 5775
+      },
+      {
+        "name": "eslint-check",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm.\r\n\r\n\u003E agrotrace@1.0.0 lint\r\n\u003E eslint app components lib --max-warnings=0\r\n\r\n",
+        "durationMs": 10136
+      },
+      {
+        "name": "production-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm.\r\n\r\n\u003E agrotrace@1.0.0 build\r\n\u003E next build\r\n\r\n\u25B2 Next.js 16.5.3 (Turbopack)\r\n- Environments: .env\r\n\u2713 Running next.config.ts took 68ms\r\n\r\n  Creating an optimized production build ...\r\n\u2713 Compiled successfully in 451ms\r\n  Running TypeScript ...\r\n  Finished TypeScript in 2.2s ...\r\n  Collecting page data using 5 workers ...\r\n  Generating static pages using 5 workers (0/3) ...\r\n\u2713 Generating static pages using 5 workers (3/3) in 251ms\r\n  Finalizing page optimization ...\r\n\r\nRoute (app)\r\n\u250C \u25CB /\r\n\u251C \u25CB /_not-found\r\n\u2514 \u0192 /trace/[batchId]\r\n\r\n\r\n\u25CB  (Static)   prerendered as static content\r\n\u0192  (Dynamic)  server-rendered on demand\r\n\r\n",
+        "durationMs": 7328
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm.\r\n\r\n\u003E agrotrace@1.0.0 test\r\n\u003E vitest run\r\n\r\n\r\n RUN  v5.1.2 C:/laragon/www/AGROTRACE\r\n\r\n\r\n Test Files  1 passed (1)\r\n      Tests  3 passed (3)\r\n   Start at  19:44:13\r\n   Duration  485ms (transform 60%, import 22%, worker 9%, tests 8%)\r\n\r\n",
+        "durationMs": 2255,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 3,
+          "testsPassed": 3,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "homepage-auth-entry",
+        "kind": "http-probe",
+        "verificationMethod": "output-contains",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022id\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/app_globals_0yg4wg8plh8sv.css\u0022 data-precedence=\u0022next_static/chunks/app_globals_0yg4wg8plh8sv.css\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_0e27i7-3y4qvy._.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/1q96_modules_next_dist_compiled_react-dom_cjs_react-dom_development_1sqry0_53krp4.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1qbtdezxzgjrw._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_next-devtools_index_090k2jmam7qwg.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_0b8pxyeiy7d15._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_client_0eb3my-z57ggn._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_%40swc_helpers_cjs_1r9vbqwj2323d._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/_1anvha4rlo79g._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-_0fchecvzksp84._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/_219uq1sj0q91c._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_11z0esw1whiw4._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_html5-qrcode_esm_index_0245kuueer0v1.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/_199b_9l9m37hk._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_0o_6bsukw51jr._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_%40supabase_auth-js_dist_module_09_pb9i9h-yp5._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_1j1u6bmo_oy4v._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003EAGROTRACE \u2014 Ketertelusuran Agribisnis\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Lacak asal bahan baku, proses produksi, dan distribusi produk agribisnis melalui QR Code.\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_build_polyfills_polyfill-nomodule.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cmain class=\u0022auth-page\u0022\u003E\u003Cdiv class=\u0022auth-brand\u0022\u003E\u003Cspan class=\u0022brand-mark\u0022\u003E\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u002220\u0022 height=\u002220\u0022 viewBox=\u00220 0 24 24\u0022 fill=\u0022none\u0022 stroke=\u0022currentColor\u0022 stroke-width=\u00222.2\u0022 stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022 class=\u0022lucide lucide-sprout\u0022 aria-hidden=\u0022true\u0022\u003E\u003Cpath d=\u0022M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3\u0022\u003E\u003C/path\u003E\u003Cpath d=\u0022M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4\u0022\u003E\u003C/path\u003E\u003Cpath d=\u0022M5 21h14\u0022\u003E\u003C/path\u003E\u003C/svg\u003E\u003C/span\u003E\u003Cspan\u003EAGROTRACE\u003C/span\u003E\u003C/div\u003E\u003Cdiv class=\u0022auth-layout\u0022\u003E\u003Csection class=\u0022auth-story\u0022\u003E\u003Cdiv class=\u0022eyebrow light\u0022\u003E\u003Cspan class=\u0022live-dot\u0022\u003E\u003C/span\u003E SISTEM KETERTELUSURAN AGRIBISNIS\u003C/div\u003E\u003Ch1\u003EDari lahan hingga ke meja Anda. \u003Cem\u003ESemua terlacak.\u003C/em\u003E\u003C/h1\u003E\u003Cp\u003EBangun kepercayaan lewat cerita asal-usul produk, proses yang transparan, dan data rantai pasok yang terverifikasi.\u003C/p\u003E\u003Cdiv class=\u0022auth-story-stats\u0022\u003E\u003Cspan\u003E\u003Cstrong\u003E01\u003C/strong\u003E Asal terverifikasi\u003C/span\u003E\u003Cspan\u003E\u003Cstrong\u003E02\u003C/strong\u003E Rantai pasok transparan\u003C/span\u003E\u003Cspan\u003E\u003Cstrong\u003E03\u003C/strong\u003E QR unik per batch\u003C/span\u003E\u003C/div\u003E\u003Cdiv class=\u0022auth-story-decoration\u0022\u003E\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u0022236\u0022 height=\u0022236\u0022 viewBox=\u00220 0 24 24\u0022 fill=\u0022none\u0022 stroke=\u0022currentColor\u0022 stroke-width=\u00220.65\u0022 stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022 class=\u0022lucide lucide-qr-code\u0022 aria-hidden=\u0022true\u0022\u003E\u003Crect width=\u00225\u0022 height=\u00225\u0022 x=\u00223\u0022 y=\u00223\u0022 rx=\u00221\u0022\u003E\u003C/rect\u003E\u003Crect width=\u00225\u0022 height=\u00225\u0022 x=\u002216\u0022 y=\u00223\u0022 rx=\u00221\u0022\u003E\u003C/rect\u003E\u003Crect width=\u00225\u0022 he\n\u2026[truncated]",
+        "durationMs": 6078
+      },
+      {
+        "name": "public-trace-route",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022id\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/app_globals_0yg4wg8plh8sv.css\u0022 data-precedence=\u0022next_static/chunks/app_globals_0yg4wg8plh8sv.css\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_0e27i7-3y4qvy._.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/1q96_modules_next_dist_compiled_react-dom_cjs_react-dom_development_1sqry0_53krp4.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1qbtdezxzgjrw._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_next-devtools_index_090k2jmam7qwg.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_0b8pxyeiy7d15._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_client_0eb3my-z57ggn._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_%40swc_helpers_cjs_1r9vbqwj2323d._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/_1anvha4rlo79g._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-_0fchecvzksp84._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/_1q1-3dl5paotn._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_11z0esw1whiw4._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_%40supabase_auth-js_dist_module_09_pb9i9h-yp5._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_13-2-9bc33x4o._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/_211ij1gd8ew1v._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003EAGROTRACE \u2014 Ketertelusuran Agribisnis\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Lacak asal bahan baku, proses produksi, dan distribusi produk agribisnis melalui QR Code.\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_build_polyfills_polyfill-nomodule.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cmain class=\u0022public-trace-page\u0022\u003E\u003Cheader class=\u0022public-trace-header\u0022\u003E\u003Ca href=\u0022/\u0022\u003E\u003Cspan class=\u0022brand-mark\u0022\u003E\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u002219\u0022 height=\u002219\u0022 viewBox=\u00220 0 24 24\u0022 fill=\u0022none\u0022 stroke=\u0022currentColor\u0022 stroke-width=\u00222\u0022 stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022 class=\u0022lucide lucide-sprout\u0022 aria-hidden=\u0022true\u0022\u003E\u003Cpath d=\u0022M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3\u0022\u003E\u003C/path\u003E\u003Cpath d=\u0022M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4\u0022\u003E\u003C/path\u003E\u003Cpath d=\u0022M5 21h14\u0022\u003E\u003C/path\u003E\u003C/svg\u003E\u003C/span\u003EAGROTRACE\u003C/a\u003E\u003Cspan\u003ERantai pasok transparan \u00B7 Produk agribisnis\u003C/span\u003E\u003C/header\u003E\u003Cdiv class=\u0022public-trace-content\u0022\u003E\u003Cdiv class=\u0022panel empty-state\u0022\u003E\u003Cdiv\u003E\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u002224\u0022 height=\u002224\u0022 viewBox=\u00220 0 24 24\u0022 fill=\u0022none\u0022 stroke=\u0022currentColor\u0022 stroke-width=\u00222\u0022 stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022 class=\u0022lucide lucide-qr-code\u0022 aria-hidden=\u0022true\u0022\u003E\u003Crect width=\u00225\u0022 height=\u00225\u0022 x=\u00223\u0022 y=\u00223\u0022 rx=\u00221\u0022\u003E\u003C/rect\u003E\u003Crect width=\u00225\u0022 height=\u00225\u0022 x=\u002216\u0022 y=\u00223\u0022 rx=\u00221\u0022\u003E\u003C/rect\u003E\u003Crect width=\u00225\u0022 height=\u00225\u0022 x=\u00223\u0022 y=\u002216\u0022 rx=\u00221\u0022\u003E\u003C/rect\u003E\u003Cpath d=\u0022M21 16h-3a2 2 0 0 0-2 2v3\u0022\u003E\u003C/path\u003E\u003Cpath d=\u0022M21 21v.01\u0022\u003E\u003C/path\u003E\u003Cpath d=\u0022M12 7v3a2 2 0 0 1-2 2H7\u0022\u003E\u003C/path\u003E\u003Cpath d=\u0022M3 12h.01\u0022\u003E\u003C/path\u003E\u003Cpath d=\u0022M12 3h.01\u0022\u003E\u003C/path\u003E\u003Cpath d=\u0022M12 16v.01\u0022\u003E\u003C/path\u003E\u003Cpath d=\u0022M16 12h1\u0022\u003E\u003C/path\u003E\u003Cpath d=\u0022M21 12v.01\u0022\u003E\u003C/path\u003E\u003Cpath d=\u0022M12 21v-1\u0022\u003E\u003C/path\u003E\u003C/svg\u003E\u003C/div\u003E\u003Cb\u003EMemuat ketertelusuran...\u003C/b\u003E\u003Cp\u003EMengambil catatan batch dari penyimpanan cloud.\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\u003C/main\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003Cscript id=\u0022_R_\u0022\u003Eself.__next_r=\u0022uECevRONpxM-1SRJGOMju\u0022;var __nextHmrInitialVersion=\u00220\u0022;\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-cli\n\u2026[truncated]",
+        "durationMs": 6435
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "ci"
+        ],
+        "cwd": "C:\\laragon\\www\\AGROTRACE",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v24.11.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.10.0",
+        "cleanup": {
+          "RootProcessId": 25128,
+          "Completed": true,
+          "ProcessesObserved": 5,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "typescript-typecheck",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "typecheck"
+        ],
+        "cwd": "C:\\laragon\\www\\AGROTRACE",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v24.11.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.10.0",
+        "cleanup": {
+          "RootProcessId": 11048,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "eslint-check",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "cwd": "C:\\laragon\\www\\AGROTRACE",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v24.11.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.10.0",
+        "cleanup": {
+          "RootProcessId": 9328,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "production-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\laragon\\www\\AGROTRACE",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v24.11.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.10.0",
+        "cleanup": {
+          "RootProcessId": 15772,
+          "Completed": true,
+          "ProcessesObserved": 17,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\laragon\\www\\AGROTRACE",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v24.11.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.10.0",
+        "cleanup": {
+          "RootProcessId": 13548,
+          "Completed": true,
+          "ProcessesObserved": 9,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "homepage-auth-entry",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "dev"
+        ],
+        "cwd": "C:\\laragon\\www\\AGROTRACE",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v24.11.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.10.0",
+        "cleanup": {
+          "RootProcessId": 3420,
+          "Completed": true,
+          "ProcessesObserved": 12,
+          "ProcessesTerminated": 6,
+          "Failure": null
+        }
+      },
+      {
+        "source": "public-trace-route",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "dev"
+        ],
+        "cwd": "C:\\laragon\\www\\AGROTRACE",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v24.11.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.10.0",
+        "cleanup": {
+          "RootProcessId": 36988,
+          "Completed": true,
+          "ProcessesObserved": 13,
+          "ProcessesTerminated": 6,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}
