@@ -7,4 +7,5 @@ coverage/
 !.env.example
 npm-debug.log*
 readme.md
+arsip/
 supabase/
