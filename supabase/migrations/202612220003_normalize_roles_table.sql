@@ -25,7 +25,7 @@ begin
       and column_name = 'role_id'
   ) then
     alter table public.profiles add column role_id uuid;
-  end;
+  end if;
 end;
 $$;
 
